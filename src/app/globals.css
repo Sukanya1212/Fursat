@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --surface-subtle: #f8fafc;
+  --border-hairline: #e2e8f0;
+  --ink-primary: #111827;
+  --ink-secondary: #4b5563;
+
+  /* Coolors reference palette — Light mode */
+  --pastel-cyan-bg: #ccf6fa;
+  --pastel-cyan-ink: #007a8c;
+  --pastel-cyan-muted: #0e6977;
+  --pastel-cyan-bar: #008ea3;
+
+  --pastel-blue-bg: #dce9ff;
+  --pastel-blue-ink: #1d5ce0;
+  --pastel-blue-muted: #2652b0;
+  --pastel-blue-bar: #1d5ce0;
+
+  --pastel-lavender-bg: #efe2fd;
+  --pastel-lavender-ink: #7b1fa2;
+  --pastel-lavender-muted: #6b2e8a;
+  --pastel-lavender-bar: #7b1fa2;
+
+  --pastel-pink-bg: #fde4ee;
+  --pastel-pink-ink: #b81d66;
+  --pastel-pink-muted: #9a275c;
+  --pastel-pink-bar: #b81d66;
+
+  --pastel-peach-bg: #ffedd5;
+  --pastel-peach-ink: #c25100;
+  --pastel-peach-muted: #9c470d;
+  --pastel-peach-bar: #d95b00;
+
+  --pastel-amber-bg: #fef6c3;
+  --pastel-amber-ink: #9a6700;
+  --pastel-amber-muted: #82590a;
+  --pastel-amber-bar: #b07800;
+
+  --pastel-mint-bg: #d6f8e3;
+  --pastel-mint-ink: #0a8754;
+  --pastel-mint-muted: #136d47;
+  --pastel-mint-bar: #0a8754;
+
+  --accent-coral-bg: #ef4444;
+  --accent-coral-hover: #dc2626;
+  --accent-coral-ink: #ffffff;
+  --accent-coral-muted: #fee2e2;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #11141a;
+  --surface: #171b23;
+  --surface-subtle: #1d222c;
+  --border-hairline: #272e3c;
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #94a3b8;
+
+  /* Coolors reference palette — Dark mode (muted dark pastel tints + crisp readable ink) */
+  --pastel-cyan-bg: #0f2b31;
+  --pastel-cyan-ink: #67e8f9;
+  --pastel-cyan-muted: #99e2ec;
+  --pastel-cyan-bar: #22d3ee;
+
+  --pastel-blue-bg: #142442;
+  --pastel-blue-ink: #93c5fd;
+  --pastel-blue-muted: #b7d4fb;
+  --pastel-blue-bar: #60a5fa;
+
+  --pastel-lavender-bg: #271938;
+  --pastel-lavender-ink: #d8b4fe;
+  --pastel-lavender-muted: #e5cdfd;
+  --pastel-lavender-bar: #c084fc;
+
+  --pastel-pink-bg: #361727;
+  --pastel-pink-ink: #f9a8d4;
+  --pastel-pink-muted: #fbc6e2;
+  --pastel-pink-bar: #f472b6;
+
+  --pastel-peach-bg: #331f12;
+  --pastel-peach-ink: #fdba74;
+  --pastel-peach-muted: #fed1a4;
+  --pastel-peach-bar: #fb923c;
+
+  --pastel-amber-bg: #2e2611;
+  --pastel-amber-ink: #fde047;
+  --pastel-amber-muted: #f7e68b;
+  --pastel-amber-bar: #facc15;
+
+  --pastel-mint-bg: #102e22;
+  --pastel-mint-ink: #6ee7b7;
+  --pastel-mint-muted: #9eedcd;
+  --pastel-mint-bar: #34d399;
+
+  --accent-coral-bg: #dc2626;
+  --accent-coral-hover: #b91c1c;
+  --accent-coral-ink: #ffffff;
+  --accent-coral-muted: #fecaca;
+}
+
+html,
+body {
+  background-color: var(--canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Remove number input spinner clutter for clean time inputs */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
